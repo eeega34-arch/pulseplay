@@ -1,0 +1,6 @@
+{
+  "name": "PulsePlay",
+  "description": "Local music and video player for your phone with background audio playback, folder library linking, playlists, and full-screen theater video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
